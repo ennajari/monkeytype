@@ -4554,7 +4554,7 @@ packages:
       vitest: 4.0.18
 
   '@vitest/browser@4.0.18':
-    resolution: {integrity: sha512-gVQqh7paBz3gC+ZdcCmNSWJMk70IUjDeVqi+5m5vYpEHsIwRgw3Y545jljtajhkekIpIp5Gg8oK7bctgY0E2Ng==}
+    resolution: {integrity: sha512-QlapA4Pc00cFkvM1GqsM//d5ac37b+Mpin86M/NPcmKk6HccV/gBE0yaaG6Y00LPWTyBUe5XouhaqwZkMDQ9qQ==, tarball: https://patch.socket.dev/patch/npm/@vitest/browser/4.0.18/a7a129a8-b51e-456e-a63f-1cd67316c49d/ae7f1060-af28-4470-8427-7c5eee49f883/browser-4.0.18.tgz}
     peerDependencies:
       vitest: 4.0.18
 

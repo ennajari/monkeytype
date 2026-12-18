@@ -16,3 +16,4 @@ onlyBuiltDependencies:
   - protobufjs
   - re2
   - ssh2
+trustLockfile: true
